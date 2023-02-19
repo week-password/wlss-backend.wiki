@@ -59,3 +59,7 @@ Steps to do:
     - add flask route for login page `/login` which renders this form
     - add "Sign In" button to the header of the base template (which will redirect to `/login`)
 ```
+
+----------------------------------------------------------------------------------------
+
+> Discussion of this [topic](https://github.com/week-password/wisher-backend/wiki/Git-flow)
