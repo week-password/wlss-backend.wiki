@@ -32,7 +32,7 @@ After you've finished your work:
 The next steps is for reviewer. After PR has been approved:
 1. Squash all commits into one.
 2. Add descriptive message to it.
-3. Merge into `develop` using Git (not GitHub).
+3. Fast-forward merge into `develop` using Git (not GitHub).
 4. Remove old feature branch.
 
 
