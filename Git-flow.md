@@ -63,4 +63,4 @@ Steps to do:
 
 ----------------------------------------------------------------------------------------
 
-> Discussion of this [topic](https://github.com/week-password/wisher-backend/wiki/Git-flow)
+> Discussion of this [topic](https://github.com/week-password/wisher-backend/discussions/3)
