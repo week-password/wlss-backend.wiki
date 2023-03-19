@@ -11,7 +11,7 @@ Each feature branch must have an associated ticket, which contains detailed desc
 
 `<prefix>/<ticket_number>-<ticket_title>`
 
-Here <prefix> is one of "feature", "bug" or "hotfix". `<ticket_number>` is just a number of associated ticket. And `<ticket_title>` is a title of associated ticket with all words in lower case separated by dashes (`-`) without any special symbols like caveats, brackets, colons etc.
+Here <prefix> is one of `feature`, `bug` or `hotfix`. `<ticket_number>` is just a number of associated ticket. And `<ticket_title>` is a title of associated ticket with all words in lower case separated by dashes (`-`) without any special symbols like caveats, brackets, colons etc.
 For example: 
 - ticket: `42: Add "Sign Up" button`
 - branch: `feature/42-add-sign-up-button`
