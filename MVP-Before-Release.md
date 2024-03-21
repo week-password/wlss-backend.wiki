@@ -70,3 +70,6 @@
 
 
 продумать иерархию и коды ошибок
+
+
+добавить опцию validate_assignment=True в базовую модель src.shared.schemas.Schema
